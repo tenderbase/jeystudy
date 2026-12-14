@@ -1,3 +1,4 @@
+import AnimatedStats from "./components/animated-stats";
 import { ArrowUpRight, BookOpen, Brain, FileText, Languages, Mic, Image as ImageIcon, GraduationCap, ShieldCheck, Smartphone, Globe2, Zap, Check, Menu, X, MessageCircle, Headphones, Play, Clock3 } from "lucide-react";
 
 const appUrl = "https://jeystudy.app/";
@@ -66,7 +67,7 @@ export default function Home() {
       <div className="hero-bottom container"><span>LEARN AT YOUR OWN PACE</span><span className="hero-bottom-rule"/><span>BUILT FOR YOUR NEXT STEP</span></div>
     </section>
 
-    <section className="intro-strip"><div className="container intro-inner"><p>One learning companion.<br/><strong>More ways to move forward.</strong></p><div className="intro-stats"><div><span>45</span><small>LANGUAGE TUTORS</small></div><div><span>11</span><small>SA OFFICIAL LANGUAGES</small></div><div><span>24/7</span><small>LEARN ON YOUR SCHEDULE</small></div></div></div></section>
+    <section className="intro-strip"><div className="container intro-inner"><p>One learning companion.<br/><strong>More ways to move forward.</strong></p><AnimatedStats /></div></section>
 
     <section className="section features-section" id="features"><div className="container"><div className="section-heading"><div><div className="eyebrow"><span className="eyebrow-line"/> The JeyStudy experience</div><h2>More than answers.<br/><em>A better way</em> to learn.</h2></div><p className="section-intro">A collection of thoughtful tools to help you explore a subject, make sense of your material and turn understanding into progress.</p></div>
       <div className="feature-list">{features.map((f) => {const Icon=f.icon;return <article className="feature-row" key={f.title}><div className="feature-icon"><Icon size={22} strokeWidth={1.5}/></div><h3>{f.title}</h3><p>{f.text}</p><ArrowUpRight className="feature-arrow" size={19}/></article>})}</div>
