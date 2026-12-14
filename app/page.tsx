@@ -2,12 +2,12 @@ import { ArrowUpRight, BookOpen, Brain, FileText, Languages, Mic, Image as Image
 
 const appUrl = "https://jeystudy.app/";
 const features = [
-  { icon: Brain, number: "01", title: "Understand, don't just memorise", text: "Ask Jey about homework, research or difficult topics and work through clear explanations at your own pace." },
-  { icon: FileText, number: "02", title: "Bring your own study material", text: "Upload documents, notes, photos and PDFs. Use your own learning material as the starting point for a focused conversation." },
-  { icon: Zap, number: "03", title: "Turn learning into practice", text: "Create multiple-choice quizzes and flashcards to revisit important ideas and strengthen your understanding." },
-  { icon: Languages, number: "04", title: "Learn across languages", text: "Explore talking AI tutors in 45 languages, including all 11 official South African languages." },
-  { icon: Mic, number: "05", title: "Speak and listen", text: "Ask questions with your voice and listen to spoken responses for a more flexible learning experience." },
-  { icon: Smartphone, number: "06", title: "Pick up wherever you are", text: "Access JeyStudy from your phone, tablet or computer and make learning fit around your day." }
+  { icon: Brain, title: "Understand, don't just memorise", text: "Ask Jey about homework, research or difficult topics and work through clear explanations at your own pace." },
+  { icon: FileText, title: "Bring your own study material", text: "Upload documents, notes, photos and PDFs. Use your own learning material as the starting point for a focused conversation." },
+  { icon: Zap, title: "Turn learning into practice", text: "Create multiple-choice quizzes and flashcards to revisit important ideas and strengthen your understanding." },
+  { icon: Languages, title: "Learn across languages", text: "Explore talking AI tutors in 45 languages, including all 11 official South African languages." },
+  { icon: Mic, title: "Speak and listen", text: "Ask questions with your voice and listen to spoken responses for a more flexible learning experience." },
+  { icon: Smartphone, title: "Pick up wherever you are", text: "Access JeyStudy from your phone, tablet or computer and make learning fit around your day." }
 ];
 const plans = [
   { name: "Free", price: "$0", desc: "A place to start learning", items: ["Chat with Jey for research, homework and quizzes", "Standard AI model", "Free chat history is removed after 7 days of inactivity"] },
@@ -69,7 +69,7 @@ export default function Home() {
     <section className="intro-strip"><div className="container intro-inner"><p>One learning companion.<br/><strong>More ways to move forward.</strong></p><div className="intro-stats"><div><span>45</span><small>LANGUAGE TUTORS</small></div><div><span>11</span><small>SA OFFICIAL LANGUAGES</small></div><div><span>24/7</span><small>LEARN ON YOUR SCHEDULE</small></div></div></div></section>
 
     <section className="section features-section" id="features"><div className="container"><div className="section-heading"><div><div className="eyebrow"><span className="eyebrow-line"/> The JeyStudy experience</div><h2>More than answers.<br/><em>A better way</em> to learn.</h2></div><p className="section-intro">A collection of thoughtful tools to help you explore a subject, make sense of your material and turn understanding into progress.</p></div>
-      <div className="feature-list">{features.map((f) => {const Icon=f.icon;return <article className="feature-row" key={f.number}><span className="feature-number">{f.number}</span><div className="feature-icon"><Icon size={22} strokeWidth={1.5}/></div><h3>{f.title}</h3><p>{f.text}</p><ArrowUpRight className="feature-arrow" size={19}/></article>})}</div>
+      <div className="feature-list">{features.map((f) => {const Icon=f.icon;return <article className="feature-row" key={f.title}><div className="feature-icon"><Icon size={22} strokeWidth={1.5}/></div><h3>{f.title}</h3><p>{f.text}</p><ArrowUpRight className="feature-arrow" size={19}/></article>})}</div>
     </div></section>
 
     <section className="how-section" id="how"><div className="container how-layout"><div className="how-heading"><div className="eyebrow"><span className="eyebrow-line"/> A simple starting point</div><h2>From “I don't get it”<br/>to <em>“I've got this.”</em></h2><p>Learning is a process. Jey helps you take the next useful step, whether that's asking a question, unpacking an explanation or checking what you've understood.</p><Button href={appUrl} outline>Try it for yourself</Button></div><div className="process"><article><span className="process-index">01</span><div><h3>Start with a question</h3><p>Type a question, speak to Jey or bring your own notes and documents into the conversation.</p></div><span className="process-mark">↗</span></article><article><span className="process-index">02</span><div><h3>Explore the explanation</h3><p>Work through the topic with AI study support and follow up wherever you need more clarity.</p></div><span className="process-mark">↗</span></article><article><span className="process-index">03</span><div><h3>Put your knowledge to work</h3><p>Revisit important ideas with quizzes and flashcards, then keep building from there.</p></div><span className="process-mark">↗</span></article></div></div></section>
