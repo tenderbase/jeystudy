@@ -71,3 +71,9 @@ img{max-width:100%}
 .about-mark img{width:250px;max-width:100%;height:auto;max-height:none;object-fit:contain}
 @media(max-width:800px){.about-layout{grid-template-columns:1fr}.about-mark img{width:250px;max-width:100%;height:auto}}
 @media(max-width:520px){.about-mark{width:100%}.about-mark img{width:250px;max-width:100%;height:auto}}
+
+/* Language section artwork: supplied image at 250px, responsive on mobile. */
+.language-art{display:flex;align-items:center;justify-content:center;min-width:0}
+.language-image{display:block;width:250px;max-width:100%;height:auto;max-height:100%;object-fit:contain}
+@media(max-width:800px){.language-image{width:250px;max-width:100%;height:auto}}
+@media(max-width:520px){.language-image{width:250px;max-width:100%;height:auto}}
