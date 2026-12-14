@@ -104,3 +104,7 @@ img{max-width:100%}
 
 /* Final call-to-action background image opacity: 40%. */
 .final-cta::before{opacity:.4}
+
+
+/* Final call-to-action background image opacity: 30%. */
+.final-cta::before{opacity:.3}
