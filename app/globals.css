@@ -4,3 +4,7 @@
 @media(max-width:950px){.links{gap:13px;font-size:.8rem}.plans{grid-template-columns:repeat(3,1fr)}.grid3{grid-template-columns:repeat(2,1fr)}.footgrid{grid-template-columns:1.4fr 1fr 1fr}}
 @media(max-width:720px){.wrap{width:min(100% - 34px,560px)}.navin{height:68px}.links{display:none}.mobile{display:block}.navcta{display:none}.hero{padding:64px 0}.heroGrid,.split{grid-template-columns:1fr}.heroGrid{gap:15px}.hero h1{font-size:3.4rem}.mascot{min-height:310px}.shield{width:285px}.botImage{width:min(78%,245px);height:min(78%,245px)}.section{padding:72px 0}.grid3,.grid2{grid-template-columns:1fr}.plans{grid-template-columns:1fr 1fr}.plan:last-child{grid-column:1/-1}.footgrid{grid-template-columns:1fr 1fr}.ctaBox{padding:35px 20px}}
 @media(max-width:420px){.plans{grid-template-columns:1fr}.plan:last-child{grid-column:auto}.footgrid{grid-template-columns:1fr}.hero h1{font-size:2.9rem}}
+body::after{content:"";position:fixed;inset:0;z-index:1000;pointer-events:none;opacity:.045;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='.5'/%3E%3C/svg%3E");background-size:180px 180px}
+.shield{border:0;background:transparent;box-shadow:none}
+.btnGold:hover{box-shadow:0 12px 24px #d8b34d33,0 24px 56px #d8b34d18}
+.feature:hover,.infoCard:hover{box-shadow:0 10px 24px #0005,0 24px 56px #0003}
