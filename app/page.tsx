@@ -30,7 +30,7 @@ const faqs = [
 ];
 const navItems = [["Features", "#features"], ["How it works", "#how"], ["AI tutors", "#tutors"], ["Study guides", "#guides"], ["Pricing", "#pricing"], ["About", "#about"]];
 function Brand() {
-  return <a className="brand" href="#home" aria-label="JeyStudy home"><img className="brand-logo" src="/jeylogo.svg" alt="JeyStudy"/></a>;
+  return <a className="brand" href="#home" aria-label="JeyStudy home"><img className="brand-logo" src="https://raw.githubusercontent.com/tenderbase/jeystudy/main/jeystudy.png" alt="JeyStudy"/></a>;
 }
 function Button({ href, children, outline = false }: { href: string; children: React.ReactNode; outline?: boolean }) {
   return <a className={`button ${outline ? "button-outline" : "button-gold"}`} href={href}>{children}<ArrowUpRight size={16} strokeWidth={1.8}/></a>;
