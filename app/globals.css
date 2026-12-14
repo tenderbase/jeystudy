@@ -53,3 +53,9 @@ img{max-width:100%}
   .hero-tutor{max-height:300px}
   .tutor-frame img{max-height:270px}
 }
+
+/* About-section mascot: fixed 500px target, constrained to the available screen width. */
+.about-layout{grid-template-columns:minmax(0,500px) 1fr}
+.about-mark img{width:500px;max-width:100%;height:auto;max-height:none;object-fit:contain}
+@media(max-width:800px){.about-layout{grid-template-columns:1fr}.about-mark img{width:500px;max-width:100%;height:auto}}
+@media(max-width:520px){.about-mark{width:100%}.about-mark img{width:500px;max-width:100%;height:auto}}
