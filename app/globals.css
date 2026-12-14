@@ -30,3 +30,26 @@
 .brand-logo{height:200px;width:auto;max-width:100%;object-fit:contain;display:block}
 .footer-brand .brand-logo{height:200px;width:auto}
 @media(max-width:800px){.site-header{height:auto;min-height:220px}.header-inner{height:auto;min-height:220px}.brand-logo,.footer-brand .brand-logo{height:200px;width:auto}}
+
+
+/* Responsive image sizing and a more prominent About mascot. */
+img{max-width:100%}
+.about-mark{display:flex;align-items:center;justify-content:flex-start}
+.about-mark img{width:clamp(180px,22vw,280px);height:auto;max-width:100%;object-fit:contain}
+.brand-logo{height:96px;width:auto;max-width:min(100%,240px);object-fit:contain}
+.footer-brand .brand-logo{height:96px;width:auto}
+.hero-tutor,.tutor-frame img{display:block;max-width:100%;height:auto;max-height:510px;object-fit:contain}
+@media(max-width:800px){
+  .about-mark img{width:clamp(150px,34vw,210px)}
+  .brand-logo,.footer-brand .brand-logo{height:76px;width:auto;max-width:100%}
+  .hero-tutor{max-height:360px;width:100%}
+  .tutor-frame img{max-height:310px;width:100%}
+  .hero-art,.tutor-frame{max-width:100%;min-width:0}
+}
+@media(max-width:520px){
+  .about-mark{width:100%;border-right:0;border-bottom:1px solid var(--line);padding:0 0 16px}
+  .about-mark img{width:170px;max-height:190px}
+  .brand-logo,.footer-brand .brand-logo{height:64px;width:auto}
+  .hero-tutor{max-height:300px}
+  .tutor-frame img{max-height:270px}
+}
