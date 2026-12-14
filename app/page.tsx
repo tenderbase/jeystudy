@@ -1,4 +1,4 @@
-import { ArrowUpRight, BookOpen, Brain, FileText, Languages, Mic, Image as ImageIcon, GraduationCap, Sparkles, ShieldCheck, Smartphone, Globe2, Zap, Check, Menu, X, MessageCircle, Headphones, Play, Clock3 } from "lucide-react";
+import { ArrowUpRight, BookOpen, Brain, FileText, Languages, Mic, Image as ImageIcon, GraduationCap, ShieldCheck, Smartphone, Globe2, Zap, Check, Menu, X, MessageCircle, Headphones, Play, Clock3 } from "lucide-react";
 
 const appUrl = "https://jeystudy.app/";
 const features = [
@@ -30,7 +30,7 @@ const faqs = [
 ];
 const navItems = [["Features", "#features"], ["How it works", "#how"], ["AI tutors", "#tutors"], ["Study guides", "#guides"], ["Pricing", "#pricing"], ["About", "#about"]];
 function Brand() {
-  return <a className="brand" href="#home" aria-label="JeyStudy home"><span className="brand-symbol">J</span><span className="brand-type">JEYSTUDY<span>LEARN SMART. LIVE BRIGHT.</span></span></a>;
+  return <a className="brand" href="#home" aria-label="JeyStudy home"><img className="brand-logo" src="/jeylogo.svg" alt="JeyStudy"/></a>;
 }
 function Button({ href, children, outline = false }: { href: string; children: React.ReactNode; outline?: boolean }) {
   return <a className={`button ${outline ? "button-outline" : "button-gold"}`} href={href}>{children}<ArrowUpRight size={16} strokeWidth={1.8}/></a>;
@@ -60,9 +60,7 @@ export default function Home() {
           <div className="hero-footnote"><span className="gold-dot"/> Jey (English) is free to use</div>
         </div>
         <div className="hero-art">
-          <div className="art-kicker">YOUR STUDY COMPANION <span>01 / 03</span></div>
-          <div className="tutor-frame"><div className="frame-corner frame-tl"/><div className="frame-corner frame-br"/><img src="https://jeystudy.app/assets/jey-tutor-3ytHeu2m.webp" alt="Jey, the JeyStudy AI tutor" fetchPriority="high"/><div className="image-caption"><span className="caption-pulse"/><span>Meet Jey</span><small>HERE WHEN YOU NEED A HAND</small></div></div>
-          <div className="art-note"><Sparkles size={15}/><span>Curiosity looks good on you.</span></div>
+          <img className="hero-tutor" src="https://jeystudy.app/assets/jey-tutor-3ytHeu2m.webp" alt="Jey, the JeyStudy AI tutor" fetchPriority="high"/>
         </div>
       </div>
       <div className="hero-bottom container"><span>LEARN AT YOUR OWN PACE</span><span className="hero-bottom-rule"/><span>BUILT FOR YOUR NEXT STEP</span></div>
