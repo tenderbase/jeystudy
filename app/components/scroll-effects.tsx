@@ -24,20 +24,14 @@ export default function ScrollEffects() {
       if (!frame) frame = window.requestAnimationFrame(updateParallax);
     };
 
+    // Let the browser perform native hash navigation so CSS smooth scrolling
+    // animates reliably on desktop and mobile. Only close the mobile menu here.
     const onClick = (event: MouseEvent) => {
       const link = (event.target as HTMLElement).closest<HTMLAnchorElement>('a[href^="#"]');
       if (!link) return;
-      const hash = link.getAttribute("href");
-      if (!hash || hash === "#") return;
-      const target = document.querySelector<HTMLElement>(hash);
-      if (!target) return;
-      event.preventDefault();
-      if (mobileMenu instanceof HTMLDetailsElement) mobileMenu.open = false;
-      const header = document.querySelector<HTMLElement>(".site-header");
-      const offset = header?.getBoundingClientRect().height ?? 0;
-      const top = target.getBoundingClientRect().top + window.scrollY - offset - 10;
-      window.scrollTo({ top: Math.max(0, top), behavior: reduceMotion.matches ? "auto" : "smooth" });
-      window.history.pushState(null, "", hash);
+      if (mobileMenu instanceof HTMLDetailsElement && mobileMenu.contains(link)) {
+        mobileMenu.open = false;
+      }
     };
 
     document.addEventListener("click", onClick);
