@@ -335,3 +335,10 @@ img{max-width:100%}
 .how-section{position:relative;isolation:isolate;overflow:hidden;background:#0E1B2E}
 .how-section::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background-image:url("https://raw.githubusercontent.com/tenderbase/jeystudy/refs/heads/main/start1.jpg");background-position:center;background-size:cover;background-repeat:no-repeat;opacity:.20}
 .how-section>.container{position:relative;z-index:1}
+
+
+/* Smooth in-page navigation with clearance for the sticky header. */
+html{scroll-behavior:smooth;scroll-padding-top:230px}
+#home,#features,#how,#tutors,#guides,#pricing,#about,#faq{scroll-margin-top:230px}
+@media(max-width:800px){html{scroll-padding-top:82px}#home,#features,#how,#tutors,#guides,#pricing,#about,#faq{scroll-margin-top:82px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
