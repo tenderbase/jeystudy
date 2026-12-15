@@ -1,3 +1,4 @@
+import ScrollEffects from "./components/scroll-effects";
 import AnimatedStats from "./components/animated-stats";
 import { ArrowUpRight, BookOpen, Brain, FileText, Languages, Mic, Image as ImageIcon, GraduationCap, ShieldCheck, Smartphone, Globe2, Zap, Check, Menu, X, MessageCircle, Headphones, Play, Clock3 } from "lucide-react";
 
@@ -38,6 +39,7 @@ function Button({ href, children, outline = false }: { href: string; children: R
 }
 export default function Home() {
   return <main>
+    <ScrollEffects/>
     <header className="site-header">
       <div className="container header-inner">
         <Brand/>
