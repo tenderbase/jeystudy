@@ -413,3 +413,20 @@ html{scroll-behavior:smooth;scroll-padding-top:96px}
   .language-chips span{min-height:39px;font-size:.74rem}
 }
 @media(prefers-reduced-motion:reduce){.language-chips span{transition:none}}
+
+
+/* Compact the oversized header while keeping the logo proportional. */
+.site-header{height:auto;min-height:112px}
+.header-inner{height:auto;min-height:112px}
+@media(max-width:800px){
+  .site-header,.header-inner{height:auto;min-height:92px}
+}
+@media(max-width:520px){
+  .site-header,.header-inner{height:auto;min-height:80px}
+}
+html{scroll-padding-top:120px}
+#home,#features,#how,#tutors,#guides,#pricing,#about,#faq{scroll-margin-top:120px}
+@media(max-width:800px){
+  html{scroll-padding-top:100px}
+  #home,#features,#how,#tutors,#guides,#pricing,#about,#faq{scroll-margin-top:100px}
+}
