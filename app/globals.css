@@ -333,5 +333,5 @@ img{max-width:100%}
 
 /* A simple starting point: photographic background with a deep navy readability overlay. */
 .how-section{position:relative;isolation:isolate;overflow:hidden;background:#0E1B2E}
-.how-section::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background-image:linear-gradient(105deg,rgba(7,13,22,.20),rgba(10,20,33,.20)),url("https://raw.githubusercontent.com/tenderbase/jeystudy/refs/heads/main/start1.jpg");background-position:center;background-size:cover;background-repeat:no-repeat}
+.how-section::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background-image:url("https://raw.githubusercontent.com/tenderbase/jeystudy/refs/heads/main/start1.jpg");background-position:center;background-size:cover;background-repeat:no-repeat;opacity:.30}
 .how-section>.container{position:relative;z-index:1}
