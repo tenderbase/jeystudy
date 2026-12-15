@@ -342,3 +342,28 @@ html{scroll-behavior:smooth;scroll-padding-top:230px}
 #home,#features,#how,#tutors,#guides,#pricing,#about,#faq{scroll-margin-top:230px}
 @media(max-width:800px){html{scroll-padding-top:82px}#home,#features,#how,#tutors,#guides,#pricing,#about,#faq{scroll-margin-top:82px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+
+/* Responsive anchor scrolling: offset follows the actual sticky header height. */
+html{scroll-behavior:smooth;scroll-padding-top:96px}
+#home,#features,#how,#tutors,#guides,#pricing,#about,#faq{scroll-margin-top:96px}
+@media(max-width:800px){
+  html{scroll-padding-top:84px}
+  #home,#features,#how,#tutors,#guides,#pricing,#about,#faq{scroll-margin-top:84px}
+}
+
+/* Scroll-driven parallax backgrounds, updated by the lightweight scroll-effects client. */
+.how-section::before,.final-cta::before{
+  inset:-12% 0;
+  transform:translate3d(0,var(--parallax-y,0px),0);
+  will-change:transform;
+}
+.how-section::before{background-position:center center}
+.final-cta::before{background-position:center center}
+@media(max-width:800px){
+  .how-section::before,.final-cta::before{inset:-9% 0;background-position:center center}
+}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .how-section::before,.final-cta::before{transform:none;will-change:auto}
+}
