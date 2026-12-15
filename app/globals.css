@@ -430,3 +430,21 @@ html{scroll-padding-top:120px}
   html{scroll-padding-top:100px}
   #home,#features,#how,#tutors,#guides,#pricing,#about,#faq{scroll-margin-top:100px}
 }
+
+
+/* Final polish: remove the divider beside the Jey mascot and the gold radial treatment from the stats banner. */
+.about-mark{border-right:0!important}
+@media(max-width:520px){.about-mark{border-bottom:0!important}}
+.intro-strip{
+  background:linear-gradient(105deg,#0b1422 0%,#101d2d 52%,#0b111b 100%)!important;
+}
+.intro-strip::before{display:none!important}
+
+/* Keep anchor navigation smooth and clear the compact sticky header. */
+html{scroll-behavior:smooth!important;scroll-padding-top:124px!important}
+#home,#features,#how,#tutors,#guides,#pricing,#about,#faq{scroll-margin-top:124px!important}
+@media(max-width:800px){
+  html{scroll-padding-top:104px!important}
+  #home,#features,#how,#tutors,#guides,#pricing,#about,#faq{scroll-margin-top:104px!important}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto!important}}
